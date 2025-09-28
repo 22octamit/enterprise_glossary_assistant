@@ -1,0 +1,95 @@
+﻿,Application (Selected),SCHEMA,TABLE_NAME,COLUMN_NAME,Definition,Synonyms,Confidence,Citations
+0,Siebel,SIEBEL,CX_DIGITAL_DOC,DOCUMENT_TYPE,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+1,Siebel,SIEBEL,CX_DIGITAL_DOC,ACCOUNT_ID,The ACCOUNT_ID is a unique identifier for an account within the Siebel CRM system. It is a text field with a length of 30 characters.,,1,"data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+2,Siebel,SIEBEL,CX_DIGITAL_DOC,APPROVAL_CD,"This column likely represents a flag or code indicating whether a record or document has been approved, potentially used to track the status of approvals within the CX Digital Doc system.",,0.8,"data/docs\Siebel\DataQAdm.pdf
+data/docs\Siebel\ITRSIA.pdf"
+3,Siebel,SIEBEL,CX_DIGITAL_DOC,APPROVAL_TYPE,This column indicates the type of approval required for a specific process or record within the CX Digital Doc system. It likely determines the workflow and authorization steps involved.,,0.9,"data/docs\Siebel\DataQAdm.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+4,Siebel,SIEBEL,CX_DIGITAL_DOC,CONTRACT_TYPE,"This column represents the type of contract, such as service agreement or sales order, used within the Siebel system to categorize and manage different types of contracts.",,0.95,data/docs\Siebel\Siebel tables and columns.pdf
+5,Siebel,SIEBEL,CX_DIGITAL_DOC,X_ATTRIB_01,Draft definition synthesized from retrieved citations. Please review.,,0.4,data/docs\Siebel\DataQAdm.pdf
+6,Siebel,SIEBEL,CX_DIGITAL_DOC,ROW_ID,"The Row ID is a unique identifier assigned to each record within the CX_DIGITAL_DOC table, facilitating record identification and management within the Siebel system.",,1,data/docs\Siebel\Siebel tables and columns.pdf
+7,Siebel,SIEBEL,CX_DIGITAL_DOC,SMS_SENT_TIME,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+8,Siebel,SIEBEL,CX_RET_SURVEY,DUE_AMT_PAID,This column represents the amount of the survey due that has been paid by the customer.,,0.95,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+9,Siebel,SIEBEL,CX_RET_SURVEY,PAR_ROW_ID,"This column likely represents a unique identifier for each row within the CX_RET_SURVEY table, used for internal tracking and referencing of survey responses.",,0.95,data/docs\Siebel\ITRSIA.pdf
+10,Siebel,SIEBEL,S_ACCNT_POSTN,END_DT,Represents the date the account posting position is no longer active or valid.,,0.95,data/docs\Siebel\ITRSIA.pdf
+11,Siebel,SIEBEL,S_ACCNT_POSTN,OU_EXT_ID,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+12,Siebel,SIEBEL,S_AGREE_ITEM,DOC_AGREE_ID,"This field likely represents a unique identifier associated with an agreement document within the Siebel system, potentially linking to related data and agreements.",,0.85,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+13,Siebel,SIEBEL,S_AGREE_ITEM,ACTION_CD,"This column represents the action code associated with an agreement item, typically indicating the type of action performed or the status of the item.",,0.95,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+14,Siebel,SIEBEL,S_AGREE_ITEM,ADJ_UNIT_PRI,"This column represents the adjustment unit price, likely used to modify the base price based on specific factors or conditions within the agreement.",,0.95,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+15,Siebel,SIEBEL,S_AGREE_ITEM,AGREE_ITM_CURCY_CD,"This column stores the currency code associated with an agreement item, indicating the monetary value is expressed in a specific currency.",,0.95,data/docs\Siebel\ITRSIA.pdf
+16,Siebel,SIEBEL,S_AGREE_ITEM,AGREE_ITM_EXCH_DT,"This column stores the date when an agreement item exchange occurred, representing the effective date of the item's exchange within the Siebel system.",,0.95,data/docs\Siebel\ITRSIA.pdf
+17,Siebel,SIEBEL,S_CONTACT,DEDUP_KEY_UPD_DT,"This column stores the date and time when the deduplication key was last updated, indicating the most recent record matching based on the deduplication process.",,0.95,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\DataQAdm.pdf"
+18,Siebel,SIEBEL,S_CONTACT,DISP_IMG_AUTH_FLG,This flag indicates whether the display image is authorized for the contact. It controls the visibility of the contact's image within the Siebel Contact system.,,0.95,data/docs\Siebel\application-services-interface-reference.pdf
+19,Siebel,SIEBEL,S_CONTACT,EMP_FLG,This column indicates whether a contact record represents an employee within the Siebel system.,,0.95,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+20,Siebel,SIEBEL,S_CONTACT,EMP_ID,An internal Siebel identifier used to uniquely represent an employee within the system. It's a key field for linking employee records to other related data.,,0.95,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+21,Siebel,SIEBEL,S_CONTACT,EMP_NUM,"This column stores the employee number associated with a contact record within the Siebel system, facilitating integration with employee-related data.",,0.95,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+22,Siebel,SIEBEL,S_DOC_AGREE,EFF_END_DATE,This column represents the date on which an agreement or contract ceases to be active.,,0.95,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+23,Siebel,SIEBEL,S_DOC_AGREE,ACTL_AMT_CURCY_CD,"This column represents the currency code associated with the actual amount, indicating the currency in which the amount is expressed.",,0.95,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\DataQAdm.pdf"
+24,Siebel,SIEBEL,S_DOC_AGREE,BK_AMT_CURCY_CD,This column stores the currency code associated with the book amount. It indicates the currency in which the book amount is represented.,,0.95,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\DataQAdm.pdf"
+25,Siebel,SIEBEL,S_DOC_AGREE,BL_CURCY_CD,"This column represents the currency code, indicating the currency in which a value is recorded within the Siebel system. It is used for financial transactions and reporting.",,0.95,"data/docs\Siebel\DataQAdm.pdf
+data/docs\Siebel\ITRSIA.pdf"
+26,Siebel,SIEBEL,S_DOC_AGREE,EST_AMT_CURCY_CD,This column represents the currency code for the estimated amount. It indicates the currency in which the estimated amount is expressed.,,0.95,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+27,Siebel,SIEBEL,S_DOC_QUOTE,DISCNT_AMT_RC,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+28,Siebel,SIEBEL,S_DOC_QUOTE,DISCNT_PERCENT,This column represents the discount percentage applied to the quote price. It's used to calculate the final price after the discount is applied.,,0.95,"data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\ITRSIA.pdf"
+29,Siebel,SIEBEL,S_DOC_QUOTE,DISCNT_RC_PCT,"This column represents the discount rate percentage applied to a quote line item, reflecting the reduction in price offered to the customer.",,0.95,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+30,Siebel,SIEBEL,S_DOC_QUOTE,DISCNT_REASON,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+31,Siebel,SIEBEL,S_DOC_QUOTE,DISCNT_REASON_RC,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+32,Siebel,SIEBEL,S_EMP_PER,EMP_STAT_CD,Draft definition synthesized from retrieved citations. Please review.,,0.4,data/docs\Siebel\ITRSIA.pdf
+33,Siebel,SIEBEL,S_EMP_PER,EMPLOYEE_TYPE_CD,"This column represents the type of employee, such as full-time, part-time, or temporary, within the Siebel system.",,0.95,data/docs\Siebel\ITRSIA.pdf
+34,Siebel,SIEBEL,S_EVT_ACT,ACT_CREATED_BY,This column stores the user ID of the individual who created the activity record.,,0.95,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+35,Siebel,SIEBEL,S_EVT_ACT,ASSESS_1,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\DataQAdm.pdf
+data/docs\Siebel\ITRSIA.pdf"
+36,Siebel,SIEBEL,S_EVT_ACT,DISPOSITION_CD,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+37,Siebel,SIEBEL,S_EVT_ACT,DOC_EXPCTD_DT,Draft definition synthesized from retrieved citations. Please review.,,0.4,data/docs\Siebel\ITRSIA.pdf
+38,Siebel,SIEBEL,S_EVT_ACT,DOC_RCVD_DT,"This column stores the date when a document was received within the Siebel system, typically related to quotes or other related records.",,0.95,data/docs\Siebel\ITRSIA.pdf
+39,Siebel,SIEBEL,S_EVT_ACT,DOC_SENT_DT,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\ITRSIA.pdf"
+40,Siebel,SIEBEL,S_EVT_ACT,DONE_FLG,"This flag indicates whether an activity is completed. A value of 'Y' signifies completion, while 'N' indicates that the activity is still in progress.",,0.95,data/docs\Siebel\ITRSIA.pdf
+41,Siebel,SIEBEL,S_EVT_ACT,EMAIL_RECIP_ADDR,This column stores the email address of the recipient for an activity or event. It's used to send email notifications or communications related to the record.,,0.95,data/docs\Siebel\ITRSIA.pdf
+42,Siebel,SIEBEL,S_EVT_ACT,EMAIL_RECIP_NAME,"This column stores the name of the email recipient, representing the individual or entity to whom an email message is sent within the Siebel system.",,0.95,data/docs\Siebel\application-services-interface-reference.pdf
+43,Siebel,SIEBEL,S_EVT_ACT,EMAIL_SNDR_ADDR,This column stores the email address used to send notifications or communications related to Siebel activities or events.,,0.95,data/docs\Siebel\ITRSIA.pdf
+44,Siebel,SIEBEL,S_EVT_ACT,EMAIL_SNDR_NAME,"This column stores the name of the email sender, typically the individual or system responsible for sending the email.",,0.95,"data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+45,Siebel,SIEBEL,S_OPTY,APPL_OWNER_TYPE_CD,"This column represents the application owner type, indicating the specific application or business unit responsible for managing the associated inventory options within Siebel.",,0.9,"data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\DataQAdm.pdf"
+46,Siebel,SIEBEL,S_OPTY,BDGTED_FLG,"This column indicates whether a record represents a budgeted amount. A value of 'Y' signifies that the record is associated with a budget, while 'N' indicates it is not.",,0.95,"data/docs\Siebel\contact table.pdf
+data/docs\Siebel\DataQAdm.pdf"
+47,Siebel,SIEBEL,S_OPTY,BUDGET_CONS_TEXT,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\DataQAdm.pdf"
+48,Siebel,SIEBEL,S_OPTY,EVAL_PERIOD,The evaluation period represents the timeframe for which data is assessed or analyzed within the Siebel system.,,0.95,data/docs\Siebel\ITRSIA.pdf
+49,Siebel,SIEBEL,S_OPTY,EVAL_START_DT,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+50,Siebel,SIEBEL,S_OPTY,X_STC_ESCL_SALES_STAGE,This column likely represents the sales stage associated with a quote item within the Siebel system. It's used to track the progress of a quote through various sales stages.,,0.8,data/docs\Siebel\ITRSIA.pdf
+51,Siebel,SIEBEL,S_OPTY,X_STC_EXPECTED_CLOSE_DT,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\DataQAdm.pdf"
+52,Siebel,SIEBEL,S_OPTY,X_STC_PROD_BASED_COUNT,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\contact table.pdf
+data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\DataQAdm.pdf"

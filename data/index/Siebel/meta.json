@@ -1,0 +1,7 @@
+{
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "chunk_size": 900,
+  "overlap": 150,
+  "num_chunks": 5889,
+  "built_at": 1758880218.8658085
+}

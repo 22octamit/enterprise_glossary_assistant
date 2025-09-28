@@ -1,0 +1,160 @@
+﻿,Application (Selected),SCHEMA,TABLE_NAME,COLUMN_NAME,Definition,Synonyms,Confidence,Citations
+0,Siebel,SIEBEL,CX_DIGITAL_DOC,DOCUMENT_TYPE,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\ITRSIA.pdf"
+1,Siebel,SIEBEL,CX_DIGITAL_DOC,ACCOUNT_ID,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\ITRSIA.pdf"
+2,Siebel,SIEBEL,CX_DIGITAL_DOC,APPROVAL_CD,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\DataQAdm.pdf
+data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+3,Siebel,SIEBEL,CX_DIGITAL_DOC,APPROVAL_TYPE,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\DataQAdm.pdf
+data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+4,Siebel,SIEBEL,CX_DIGITAL_DOC,CONTRACT_TYPE,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\ITRSIA.pdf"
+5,Siebel,SIEBEL,CX_DIGITAL_DOC,X_ATTRIB_01,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\DataQAdm.pdf
+data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+6,Siebel,SIEBEL,CX_DIGITAL_DOC,ROW_ID,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+7,Siebel,SIEBEL,CX_DIGITAL_DOC,SMS_SENT_TIME,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\ITRSIA.pdf"
+8,Siebel,SIEBEL,CX_RET_SURVEY,DUE_AMT_PAID,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+9,Siebel,SIEBEL,CX_RET_SURVEY,PAR_ROW_ID,"A unique identifier for each row within the CX_RET_SURVEY table, used to distinguish and reference individual survey responses.",,0.95,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\DataQAdm.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+10,Siebel,SIEBEL,S_ACCNT_POSTN,END_DT,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\contact table.pdf"
+11,Siebel,SIEBEL,S_ACCNT_POSTN,OU_EXT_ID,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+12,Siebel,SIEBEL,S_AGREE_ITEM,DOC_AGREE_ID,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+13,Siebel,SIEBEL,S_AGREE_ITEM,ACTION_CD,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\siebel guide.pdf"
+14,Siebel,SIEBEL,S_AGREE_ITEM,ADJ_UNIT_PRI,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\siebel guide.pdf"
+15,Siebel,SIEBEL,S_AGREE_ITEM,AGREE_ITM_CURCY_CD,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\DataQAdm.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+16,Siebel,SIEBEL,S_AGREE_ITEM,AGREE_ITM_EXCH_DT,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+17,Siebel,SIEBEL,S_CONTACT,DEDUP_KEY_UPD_DT,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\DataQAdm.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+18,Siebel,SIEBEL,S_CONTACT,DISP_IMG_AUTH_FLG,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\contact table.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+19,Siebel,SIEBEL,S_CONTACT,EMP_FLG,This column indicates whether a contact record represents an employee within the Siebel system.,,0.95,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+20,Siebel,SIEBEL,S_CONTACT,EMP_ID,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+21,Siebel,SIEBEL,S_CONTACT,EMP_NUM,This column stores the employee number associated with the contact within the Siebel system.,,0.95,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+22,Siebel,SIEBEL,S_DOC_AGREE,EFF_END_DATE,This column represents the date when an agreement or contract ceases to be active.,,0.95,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+23,Siebel,SIEBEL,S_DOC_AGREE,ACTL_AMT_CURCY_CD,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\DataQAdm.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+24,Siebel,SIEBEL,S_DOC_AGREE,BK_AMT_CURCY_CD,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\DataQAdm.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+25,Siebel,SIEBEL,S_DOC_AGREE,BL_CURCY_CD,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\DataQAdm.pdf
+data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+26,Siebel,SIEBEL,S_DOC_AGREE,EST_AMT_CURCY_CD,This column represents the currency code for the estimated amount. It indicates the currency in which the estimated amount is expressed.,,0.95,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\DataQAdm.pdf"
+27,Siebel,SIEBEL,S_DOC_QUOTE,DISCNT_AMT_RC,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+28,Siebel,SIEBEL,S_DOC_QUOTE,DISCNT_PERCENT,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+29,Siebel,SIEBEL,S_DOC_QUOTE,DISCNT_RC_PCT,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+30,Siebel,SIEBEL,S_DOC_QUOTE,DISCNT_REASON,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+31,Siebel,SIEBEL,S_DOC_QUOTE,DISCNT_REASON_RC,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+32,Siebel,SIEBEL,S_EMP_PER,EMP_STAT_CD,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\DataQAdm.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+33,Siebel,SIEBEL,S_EMP_PER,EMPLOYEE_TYPE_CD,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+34,Siebel,SIEBEL,S_EVT_ACT,ACT_CREATED_BY,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+35,Siebel,SIEBEL,S_EVT_ACT,ASSESS_1,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\DataQAdm.pdf
+data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+36,Siebel,SIEBEL,S_EVT_ACT,DISPOSITION_CD,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+37,Siebel,SIEBEL,S_EVT_ACT,DOC_EXPCTD_DT,"This column stores the expected delivery date for a quote or quote line item, representing the anticipated completion date of the associated order or service.",,0.85,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+38,Siebel,SIEBEL,S_EVT_ACT,DOC_RCVD_DT,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\DataQAdm.pdf"
+39,Siebel,SIEBEL,S_EVT_ACT,DOC_SENT_DT,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\ITRSIA.pdf"
+40,Siebel,SIEBEL,S_EVT_ACT,DONE_FLG,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\DataQAdm.pdf
+data/docs\Siebel\contact table.pdf"
+41,Siebel,SIEBEL,S_EVT_ACT,EMAIL_RECIP_ADDR,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+42,Siebel,SIEBEL,S_EVT_ACT,EMAIL_RECIP_NAME,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\ITRSIA.pdf"
+43,Siebel,SIEBEL,S_EVT_ACT,EMAIL_SNDR_ADDR,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+44,Siebel,SIEBEL,S_EVT_ACT,EMAIL_SNDR_NAME,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\ITRSIA.pdf"
+45,Siebel,SIEBEL,S_OPTY,APPL_OWNER_TYPE_CD,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\DataQAdm.pdf
+data/docs\Siebel\Siebel tables and columns.pdf"
+46,Siebel,SIEBEL,S_OPTY,BDGTED_FLG,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\contact table.pdf
+data/docs\Siebel\DataQAdm.pdf
+data/docs\Siebel\ITRSIA.pdf"
+47,Siebel,SIEBEL,S_OPTY,BUDGET_CONS_TEXT,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf
+data/docs\Siebel\DataQAdm.pdf"
+48,Siebel,SIEBEL,S_OPTY,EVAL_PERIOD,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\DataQAdm.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+49,Siebel,SIEBEL,S_OPTY,EVAL_START_DT,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\Siebel tables and columns.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+50,Siebel,SIEBEL,S_OPTY,X_STC_ESCL_SALES_STAGE,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\contact table.pdf
+data/docs\Siebel\DataQAdm.pdf"
+51,Siebel,SIEBEL,S_OPTY,X_STC_EXPECTED_CLOSE_DT,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\DataQAdm.pdf
+data/docs\Siebel\application-services-interface-reference.pdf"
+52,Siebel,SIEBEL,S_OPTY,X_STC_PROD_BASED_COUNT,Draft definition synthesized from retrieved citations. Please review.,,0.4,"data/docs\Siebel\contact table.pdf
+data/docs\Siebel\ITRSIA.pdf
+data/docs\Siebel\DataQAdm.pdf"
